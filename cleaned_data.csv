@@ -1,4 +1,4 @@
-pythonOrderID,Date,CustomerID,Product,Quantity,UnitPrice,ShippingAddress,PaymentMethod,OrderStatus,TrackingNumber,ItemsInCart,CouponCode,ReferralSource,TotalPrice
+OrderID,Date,CustomerID,Product,Quantity,UnitPrice,ShippingAddress,PaymentMethod,OrderStatus,TrackingNumber,ItemsInCart,CouponCode,ReferralSource,TotalPrice
 Ord200000,2023-01-04,C72649,Monitor,5,570.62,928 Main St,Debit Card,Shipped,Trk37947903,7,Save10,Instagram,2853.1
 Ord200001,2024-08-23,C75739,Phone,2,151.35,823 Main St,Online,Shipped,Trk91186779,3,Save10,Referral,302.7
 Ord200002,2024-02-27,C81728,Tablet,5,550.68,512 Main St,Credit Card,Cancelled,Trk42903982,8,Freeship,Email,2753.4
