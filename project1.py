@@ -1,17 +1,17 @@
-# 📌 DecodeLabs Internship Project 1
+#  DecodeLabs Internship Project 1
 # Task: Data Cleaning & Preparation
 # Author: Sandhiya
 
 import pandas as pd
 
-# 1️⃣ Load Dataset directly from Google Sheets (CSV export link)
+#  Load Dataset directly from Google Sheets (CSV export link)
 sheet_url = "https://docs.google.com/spreadsheets/d/1N4-eLmaH5I2oNfUTh-qppwjMmC0Ktqhh/export?format=csv"
 df = pd.read_csv(sheet_url)
 
 print("🔍 Raw Dataset Preview:")
 print(df.head())
 
-# 2️⃣ Handle Missing Values
+# Handle Missing Values
 for col in df.columns:
     if pd.api.types.is_numeric_dtype(df[col]):
         df[col].fillna(df[col].median(), inplace=True)
@@ -20,11 +20,11 @@ for col in df.columns:
 
 print("\n✅ Missing values handled.")
 
-# 3️⃣ Remove Duplicates
+# Remove Duplicates
 df.drop_duplicates(inplace=True)
 print("\n✅ Duplicates removed.")
 
-# 4️⃣ Correct Data Formats
+# Correct Data Formats
 if "Date" in df.columns:
     df["Date"] = pd.to_datetime(df["Date"], errors="coerce").dt.strftime("%Y-%m-%d")
 
@@ -33,6 +33,6 @@ for col in df.select_dtypes(include=["object","string"]).columns:
 
 print("\n✅ Formatting corrected.")
 
-# 5️⃣ Save Cleaned Dataset
+# Save Cleaned Dataset
 df.to_csv("cleaned_data.csv", index=False)
 print("\n🎉 Cleaned dataset saved as 'cleaned_data.csv'")
